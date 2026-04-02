@@ -29,7 +29,7 @@
                 <a href="{{ route('playground') }}" class="hover:text-white transition-colors">Playground</a>
                 <a href="{{ url('/demo/status') }}" class="hover:text-white transition-colors">API status</a>
                 <a href="https://packagist.org/packages/peppol-package/laravel-peppol-invoices" class="hover:text-white transition-colors" target="_blank" rel="noopener">Packagist</a>
-                <a href="https://github.com/peppol-package/peppol-package-laravel" class="hover:text-white transition-colors" target="_blank" rel="noopener">Code du package</a>
+                <a href="https://github.com/martin-lechene/peppol-package-laravel" class="hover:text-white transition-colors" target="_blank" rel="noopener">Code du package</a>
             </nav>
         </div>
     </header>
@@ -46,7 +46,7 @@
             <a href="{{ route('playground') }}" class="inline-flex items-center justify-center rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-600/25 hover:bg-brand-500 transition-colors">
                 Ouvrir le playground
             </a>
-            <a href="https://github.com/peppol-package/peppol-package-landingpage" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg border border-slate-600 px-6 py-3 text-sm font-medium text-slate-300 hover:border-slate-500 hover:text-white transition-colors">
+            <a href="https://github.com/martin-lechene/peppol-package-landingpage" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-lg border border-slate-600 px-6 py-3 text-sm font-medium text-slate-300 hover:border-slate-500 hover:text-white transition-colors">
                 Site vitrine (repo)
             </a>
         </div>

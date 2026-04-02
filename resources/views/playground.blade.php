@@ -80,7 +80,7 @@
                 <div class="flex items-center gap-4">
                     <a href="{{ url('/') }}"
                         class="text-sm font-medium text-brand-600 hover:text-brand-800">Accueil</a>
-                    <a href="https://github.com/peppol-package/peppol-package-laravel" target="_blank" rel="noopener"
+                    <a href="https://github.com/martin-lechene/peppol-package-laravel" target="_blank" rel="noopener"
                         class="text-sm font-medium text-gray-500 hover:text-gray-900">Package</a>
                     <a href="https://packagist.org/packages/peppol-package/laravel-peppol-invoices" target="_blank" rel="noopener"
                         class="text-sm font-medium text-gray-500 hover:text-gray-900">Packagist</a>

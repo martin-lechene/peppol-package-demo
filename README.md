@@ -51,5 +51,5 @@ You can remove the `repositories` entry from `composer.json` and use:
 
 | Resource | URL |
 |----------|-----|
-| Package | [peppol-package-laravel](https://github.com/peppol-package/peppol-package-laravel) |
-| Landing (static) | [peppol-package-landingpage](https://github.com/peppol-package/peppol-package-landingpage) |
+| Package | [peppol-package-laravel](https://github.com/martin-lechene/peppol-package-laravel) |
+| Landing (static) | [peppol-package-landingpage](https://github.com/martin-lechene/peppol-package-landingpage) |
