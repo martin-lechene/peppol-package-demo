@@ -1,0 +1,19 @@
+# Run from the parent directory that contains peppol-package-laravel and peppol-package-demo:
+#   cd ..
+#   docker compose -f peppol-package-demo/docker-compose.yml up --build -d
+services:
+  peppol-demo:
+    build:
+      context: ..
+      dockerfile: peppol-package-demo/Dockerfile
+    ports:
+      - "8484:80"
+    environment:
+      APP_ENV: local
+      APP_DEBUG: "true"
+      APP_URL: http://localhost:8484
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /var/www/app/database/database.sqlite
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+      QUEUE_CONNECTION: sync
