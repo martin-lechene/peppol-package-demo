@@ -15,16 +15,9 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 ENV COMPOSER_ALLOW_SUPERUSER=1
 
-COPY peppol-package-laravel /package
 COPY peppol-package-demo /var/www/app
 
 WORKDIR /var/www/app
-
-RUN php -r "\$j = json_decode(file_get_contents('composer.json'), true); \
-    foreach (\$j['repositories'] ?? [] as &\$r) { \
-        if ((\$r['type'] ?? '') === 'path') { \$r['url'] = '/package'; } \
-    } \
-    file_put_contents('composer.json', json_encode(\$j, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));"
 
 RUN composer install --no-interaction --prefer-dist --no-progress --no-ansi
 

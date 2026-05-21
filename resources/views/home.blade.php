@@ -55,20 +55,13 @@
             <h2 class="text-xl font-semibold text-white mb-6">Installation dans un projet Laravel</h2>
             <div class="rounded-xl border border-slate-800 bg-slate-900/50 p-6 space-y-6">
                 <div>
-                    <p class="text-slate-500 text-sm mb-2">1. Après publication sur Packagist :</p>
+                    <p class="text-slate-500 text-sm mb-2">1. Installer depuis Packagist :</p>
                     <pre class="text-sm text-emerald-400 bg-slate-950 rounded-lg p-4 overflow-x-auto border border-slate-800">composer require peppol-package/laravel-peppol-invoices</pre>
                 </div>
                 <div>
-                    <p class="text-slate-500 text-sm mb-2">2. En développement (clone des deux repos côte à côte) :</p>
-                    <pre class="text-sm text-slate-300 bg-slate-950 rounded-lg p-4 overflow-x-auto border border-slate-800 text-xs leading-relaxed">// composer.json de votre app
-&quot;repositories&quot;: [{
-    &quot;type&quot;: &quot;path&quot;,
-    &quot;url&quot;: &quot;../peppol-package-laravel&quot;,
-    &quot;options&quot;: { &quot;symlink&quot;: true }
-}],
-&quot;require&quot;: {
-    &quot;peppol-package/laravel-peppol-invoices&quot;: &quot;@dev&quot;
-}</pre>
+                    <p class="text-slate-500 text-sm mb-2">2. Migrations &amp; configuration</p>
+                    <pre class="text-sm text-emerald-400 bg-slate-950 rounded-lg p-4 overflow-x-auto border border-slate-800">php artisan migrate
+php artisan vendor:publish --tag=e-invoices-config</pre>
                 </div>
                 <div>
                     <p class="text-slate-500 text-sm mb-2">3. Migrations &amp; configuration</p>

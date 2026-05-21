@@ -6,15 +6,9 @@ Laravel application demonstrating [**peppol-package/laravel-peppol-invoices**](h
 - **`/playground`** — Interactive invoice + XML + transmit flow
 - **`GET /demo/status`** — JSON health check
 
-## Local setup (sibling clone)
+## Local setup
 
-Clone next to the package repo:
-
-```text
-www-projects/
-  peppol-package-laravel/    # the Composer package
-  peppol-package-demo/       # this app
-```
+Install the demo app like any other Laravel project, using the published package on Packagist:
 
 ```bash
 cd peppol-package-demo
@@ -37,9 +31,9 @@ cd ..
 docker compose -f peppol-package-demo/docker-compose.yml up --build -d
 ```
 
-## After the package is on Packagist
+## Package install from Packagist
 
-You can remove the `repositories` entry from `composer.json` and use:
+Use the published package name in your Laravel app:
 
 ```json
 "require": {
